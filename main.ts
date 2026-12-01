@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `I asked AI to write my jokes. It wrote a 40-page plan, three apologies, and one joke — about how busy it is.`;
+  `I asked AI to write my jokes. It delivered a 40-page plan, three apologies, and one joke — about how busy it is.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
